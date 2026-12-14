@@ -23,10 +23,10 @@ body {
     grid-template-rows: 10% 40% 40% 10% ;
     grid-template-columns: 40% 30% 30% ;
     grid-template-areas: "nav nav nav" "side st1 st2 " "side st3 st4" "footer footer footer" ;
-    gap: 1px ;
+    gap: 2px ;
     width: 100%;
     height: 100%;
-    background-color:  hsl(224, 100%, 95%);
+    background-color:  hsl(224, 100%, 95% , 25%);
 }
 .grd > * {
     background-color: hsl(228, 100%, 60%);
@@ -62,15 +62,17 @@ aside {
 }
 
 aside h1 {
-    font-size: 55px;
+    font-size: 4em;
     font-weight: 500;
-    padding-bottom: 50px
+    padding-bottom: 50px ;
+    
 }
 
 aside p {
     font-size: 17px;
     font-weight: 400;
-    max-width: 80%;
+    max-width: 70%;
+    color: hsl(224, 100%, 95% , 85%);
 }
 
 
@@ -133,7 +135,7 @@ main {
 .st1 .bottom , .st2 .bottom , .st3 .bottom , .st4 .bottom {
     font-size: 14px;
     font-weight: 400;
-    color: hsl(224, 100%, 95%);
+    color: hsl(224, 100%, 95% , 85%);
 }
 
 
