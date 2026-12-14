@@ -1,0 +1,124 @@
+html {
+    background-color: hsl(228, 100%, 60%);
+    color: white
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.grd {
+    display: grid;
+    grid-template-rows: 10% 40% 40% 10% ;
+    grid-template-columns: 40% 60% ;
+    grid-template-areas: "nav nav" "side main" "side main" "footer footer" ;
+    gap: 40px ;
+}
+
+nav {
+    grid-area: nav;
+
+    display: flex;
+    justify-content: space-between;
+}
+
+aside {
+    grid-area: side;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.lftgrd {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    display: grid;
+    grid-template-areas: "st1 st2" "st3 st4" ;
+    gap: 40px;
+}
+
+
+
+
+.st1 {
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    justify-content: space-between;
+    grid-area: st1 ;
+
+}
+
+.st1 .top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.st1 .bottom {
+
+}
+
+
+.st2 {
+    display: flex;
+    grid-area: st2;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+.st2 .top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+.st3 {
+    display: flex;
+    grid-area: st3;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+.st3 .top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+.st4 {
+    display: flex;
+    grid-area: st4;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+.st4 .top {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+footer {
+    grid-area: footer;
+}
