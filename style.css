@@ -4,6 +4,7 @@ html {
 }
 
 * {
+    font-family: 'Inter', sans-serif;
     box-sizing: border-box;
     margin: 0;
 }
@@ -20,105 +21,133 @@ body {
 .grd {
     display: grid;
     grid-template-rows: 10% 40% 40% 10% ;
-    grid-template-columns: 40% 60% ;
-    grid-template-areas: "nav nav" "side main" "side main" "footer footer" ;
-    gap: 40px ;
+    grid-template-columns: 40% 30% 30% ;
+    grid-template-areas: "nav nav nav" "side st1 st2 " "side st3 st4" "footer footer footer" ;
+    gap: 1px ;
+    width: 100%;
+    height: 100%;
+    background-color:  hsl(224, 100%, 95%);
 }
+.grd > * {
+    background-color: hsl(228, 100%, 60%);
+}
+.st1, .st2, .st3, .st4 {
+    background-color: hsl(228, 100%, 60%);
+}
+
 
 nav {
     grid-area: nav;
-
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    padding: 3em;
 }
 
+nav .r h4 , nav .l img {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* aside */
 aside {
     grid-area: side;
 
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding: 3em;
+    overflow: hidden;
+    padding-right: 8em;
 }
 
-.lftgrd {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+aside h1 {
+    font-size: 55px;
+    font-weight: 500;
+    padding-bottom: 50px
 }
 
+aside p {
+    font-size: 17px;
+    font-weight: 400;
+    max-width: 80%;
+}
+
+
+
+/* main */
 main {
-    display: grid;
-    grid-template-areas: "st1 st2" "st3 st4" ;
-    gap: 40px;
+    display: contents;
+    background-color: hsl(228, 100%, 60%);
+    
 }
-
-
 
 
 .st1 {
-    display: flex;
-    flex-direction: column;
-    align-content: space-between;
-    justify-content: space-between;
     grid-area: st1 ;
-
 }
-
-.st1 .top {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-}
-.st1 .bottom {
-
-}
-
 
 .st2 {
-    display: flex;
     grid-area: st2;
-    flex-direction: column;
-    justify-content: space-between;
-    align-content: space-between;
-}
-
-.st2 .top {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
 }
 
 
 .st3 {
-    display: flex;
     grid-area: st3;
-    flex-direction: column;
-    justify-content: space-between;
-    align-content: space-between;
-}
-
-.st3 .top {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
 }
 
 
 .st4 {
-    display: flex;
     grid-area: st4;
-    flex-direction: column;
-    justify-content: space-between;
-    align-content: space-between;
 }
 
-.st4 .top {
+
+.st1 , .st2 , .st3 , .st4 {
+    display: flex;
+    flex-direction: column;
+    align-content: space-between;
+    justify-content: space-between;
+    padding: 2em;
+    overflow: hidden;
+}
+
+
+.st1 .top , .st2 .top , .st3 .top , .st4 .top {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+
+    font-size: 20px;
+    font-weight: 400;
+}
+.st1 .bottom h3 , .st2 .bottom h3 , .st3 .bottom h3 , .st4 .bottom h3 {
+    font-size: 17px;
+    font-weight: 500;
+    color: hsl(224, 100%, 95%);
+    padding-bottom: 10px;
+}
+
+
+
+
+.st1 .bottom , .st2 .bottom , .st3 .bottom , .st4 .bottom {
+    font-size: 14px;
+    font-weight: 400;
+    color: hsl(224, 100%, 95%);
 }
 
 
 footer {
     grid-area: footer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3em;
+
 }
+
+footer h4 {
+    font-size: 14px;
+    font-weight: 400;
+}
+
