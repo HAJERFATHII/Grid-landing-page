@@ -200,6 +200,7 @@ footer h4 {
 
     transition: opacity 0.5s ease, visibility 0s linear 0.5s;
 }
+
 .grd:has(#menu:checked) .menu-list {
     opacity: 1;
     visibility: visible;
