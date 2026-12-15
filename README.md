@@ -32,7 +32,7 @@
 
 ## Live Demo
 
-[View Live Demo](#)
+[View Live Demo](https://hajerfathii.github.io/Grid-landing-page/)
 
 ## Challenge
 
